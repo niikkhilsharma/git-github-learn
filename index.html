@@ -50,6 +50,10 @@
     child.addEventListener('mouseenter', () => {
       console.log('Mouseenter on child');
     });
+
+    function logEvent(event) {
+      console.log(`${event.type} on ${event.target.className}`);
+    }
   </script>
 </body>
 
